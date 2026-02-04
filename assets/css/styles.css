@@ -1,0 +1,146 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    color:azure;
+}
+
+.body{
+    min-height: 100vh;
+    background-color:#3f7145d8;  
+}
+
+.toggle-menu{
+    display:flex;
+    justify-content:space-around;
+    font-size:20px;
+    padding:15px;
+}
+
+.nav-links{
+    text-decoration: none;
+}
+
+.content-container{
+    display:flex;
+    justify-content:space-around;
+    padding:10px;
+}
+
+.text-container{
+    display:flex;
+    flex-direction: column;
+    justify-content: space-around;
+}
+
+.head-container{
+    padding:30px;
+}
+
+.page-heading{
+    font-family: 'Arial Rounded MT Bold', sans-serif;
+    font-size:60px;
+}
+
+.business-name{
+    font-size: 60px;
+    color:#26452ad8;
+    font-weight: 700;
+}
+
+.description-and-button-container{
+    display:flex;
+    flex-direction: column;
+    gap:20px;
+    padding: 30px;
+}
+
+.tagline-container{
+    display:flex;
+    font-size:30px;
+}
+
+.description{
+    font-family: 'Arial Rounded MT Bold', sans-serif;
+    max-width: 800px;
+}
+
+.description-style{
+    color:#26452ad8;
+}
+
+.create-card-button{
+    background-color:transparent;
+    border: 2px solid white;
+    border-radius: 10px;
+    color:white;
+    font-size:20px;
+    padding:5px;
+    width: 250px;
+}
+
+.create-card-button:hover{
+    background-color: #26452ad8;
+}
+
+.main-card{
+    background-image: url(./images/business-card.jpg);
+    box-shadow: 0 1px 6px rgba(0, 0, 0, 0.12), 0 1px 4px rgba(0, 0, 0, 0.24);
+    display:flex;
+    align-items: center;
+    flex-direction: column;
+    border: 1px solid black;
+    border-radius: 10px;
+    width: 300px;
+    height: 550px;
+    padding:10px;
+    gap:10px;
+}
+
+.example-person{
+    height:150px;
+    width:150px;
+    border-radius: 50%;
+    object-fit: cover;  
+    object-position: center;
+}
+
+.name{
+    font-size: 25px;
+    font-weight: 700;
+}
+
+.title{
+    color:rgb(211, 225, 225);
+    font-size:20px;
+    font-weight: 500;
+}
+
+.company{
+    color:rgb(211, 225, 225);
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.socials-container{
+    display:flex;
+    flex-direction: column;
+    gap:7px;
+}
+
+.socials-button{
+    display: inline-flex;
+    align-items:center;
+    justify-content:flex-start;
+    background-color:transparent;
+    border-radius:10px;
+    border:2px solid white;
+    padding:5px;
+    gap: 8px;
+    font-size:20px;
+}
+
+.socials-button:hover{
+    background-color: #26452ad8;
+}
